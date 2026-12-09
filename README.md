@@ -2,15 +2,15 @@
 
 <sub>THE HERBARIUM OF UNLIKELY PLACES &nbsp;·&nbsp; FIELD JOURNAL &nbsp;·&nbsp; SPECIMEN № 20261110</sub>
 
-# Lotus..✿
+# Happy Birthday Sarah..✿
 
 *Somewhere in the universe, a lotus blooms.*
 
-<a href="https://akhil-rashed.github.io/Lotus/">
+<a href="https://akhil-rashed.github.io/Sarah-bday/">
   <img src="assets/unzip.svg" width="480" alt="An orange cover unzips to show glowing pink lotuses rising among stars">
 </a>
 
-### [✿ &nbsp;Visit the specimen&nbsp; ✿](https://akhil-rashed.github.io/Lotus/)
+### [✿ &nbsp;Visit the specimen&nbsp; ✿](https://akhil-rashed.github.io/Sarah-bday/)
 
 <sub>Tap the silver zipper pull. Turn your sound on. Stay a while.</sub>
 
@@ -36,7 +36,7 @@
 
 | | |
 |:--|:--|
-| **Common name** | Lotus..✿ (the sacred lotus, grown from code) |
+| **Common name** | Happy Birthday Sarah..✿ (the sacred lotus, grown from code) |
 | **Habitat** | A browser tab, against a drifting galaxy |
 | **Collector** | [@akhil-rashed](https://github.com/akhil-rashed) |
 | **Planted with seed** | `20261110` (the same flower grows every time) |
@@ -223,8 +223,8 @@ flowchart TB
 ## 🪴 Planting instructions
 
 ```bash
-git clone https://github.com/akhil-rashed/Lotus.git
-cd Lotus
+git clone https://github.com/akhil-rashed/Sarah-bday.git
+cd Sarah-bday
 python -m http.server 8000
 ```
 
@@ -235,7 +235,7 @@ Then visit `http://localhost:8000`.
 **Soil layout**
 
 ```text
-Lotus/
+Sarah-bday/
 ├── index.html          ← the entire universe, music included
 ├── README.md           ← this journal
 └── assets/
